@@ -10,7 +10,7 @@ This project implements a containerized Large Language Model (LLM) text completi
 * **Docker Hub Username:** `uzoma99`
   * **Backend Image (Private):** `uzoma99/digimaster-api:latest`
   * **Frontend Image (Public):** `uzoma99/digimaster-frontend:latest`
-* **GCP Deployment URL:** `http://http://34.65.53.38:8501/` (Access restricted via GCP Firewall)
+* **GCP Deployment URL:** `http://34.65.53.38:8501/` (Access restricted via GCP Firewall)
 
 ---
 
