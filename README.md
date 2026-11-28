@@ -5,12 +5,12 @@
 
 This project implements a containerized Large Language Model (LLM) text completion system consisting of a **Streamlit frontend** and a **Flask backend proxy** connected to the **OpenRouter API**. Both services are containerized with Docker, hosted on Docker Hub, orchestrated via Docker Compose, and deployed on a Google Cloud Platform (GCP) Ubuntu Virtual Machine protected by strict firewall rules.
 
-* **GitHub Username:** `<your-github-username>`
-* **GitHub Repository:** `yuting_zhang-dt1-26` (Private, collaborator `sid027` added)
+* **GitHub Username:** `Uzoma99`
+* **GitHub Repository:** `digimaster-notebook2`
 * **Docker Hub Username:** `uzoma99`
   * **Backend Image (Private):** `uzoma99/digimaster-api:latest`
   * **Frontend Image (Public):** `uzoma99/digimaster-frontend:latest`
-* **GCP Deployment URL:** `http://<your-gcp-vm-external-ip>:8501` (Access restricted via GCP Firewall)
+* **GCP Deployment URL:** `http://http://34.65.53.38:8501/` (Access restricted via GCP Firewall)
 
 ---
 
@@ -100,7 +100,7 @@ As expected in the assignment, the starter codebase required diagnosis and sever
 
 1. Create a local `.env` file based on `.env_example`:
    ```env
-   OPENROUTER_API_KEY=your_openrouter_api_key
+   OPENROUTER_API_KEY=openrouter_api_key
    BASE_URL=http://api:5001
    ```
 
